@@ -4,7 +4,7 @@
 
 ## Утечка результата `json_tokener_parse`
 
-Фрагмент получен из `.futag-fuzz-drivers-memcpy/json_tokener_parse/json_tokener_parse.1/json_tokener_parse.1.cpp`. Обёртка вызывает функцию и отбрасывает результат.
+Фрагмент получен из `verification/fixtures/json_tokener_parse.1.cpp`. Обёртка вызывает функцию и отбрасывает результат.
 
 ```cpp
 json_tokener_parse(str_str);

@@ -38,7 +38,7 @@ export FUTAG_LLVM="$PWD/.tools/futag-llvm"
 
 ## Запуск в Docker
 
-Образ сам скачивает futag-rs и toolchain, собирает библиотеку и запускает оба backend.
+Образ на Ubuntu 24.04 сам скачивает futag-rs и toolchain, собирает библиотеку и запускает оба backend. Ubuntu 22.04 не подходит из-за требований toolchain к GLIBC.
 
 ```bash
 ./Docker.build.sh
