@@ -5,6 +5,7 @@
 **/futag-fuzz-drivers*/
 **/.futag-fuzz-drivers*/
 **/json-c-json-c-*/
+**/libarchive-3.7.7/
 **/*.tar.gz
 **/*.tar.xz
 **/*.zip

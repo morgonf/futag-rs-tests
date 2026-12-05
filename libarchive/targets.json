@@ -1,0 +1,12 @@
+[
+  "archive_read_new",
+  "archive_write_new",
+  "archive_entry_new",
+  "archive_read_open_memory",
+  "archive_write_open_memory",
+  "archive_entry_pathname",
+  "archive_entry_set_pathname",
+  "archive_entry_free",
+  "archive_read_free",
+  "archive_write_free"
+]

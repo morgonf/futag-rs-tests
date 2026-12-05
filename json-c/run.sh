@@ -13,7 +13,11 @@ for backend in memcpy fdp; do
     else
         wrappers=${MAX_WRAPPERS_FDP:-10}
     fi
-    "$futag_bin" generate --library-root "$source_root" --backend "$backend" --output "$output" --max-wrappers "$wrappers" > "$results/$backend-generate.json"
+    generate_args=(--library-root "$source_root" --backend "$backend" --output "$output" --max-wrappers "$wrappers")
+    if [ -n "${FROM_LIST:-}" ]; then
+        generate_args+=(--from-list "$FROM_LIST")
+    fi
+    "$futag_bin" generate "${generate_args[@]}" > "$results/$backend-generate.json"
     "$futag_bin" compile --library-root "$source_root" --futag-llvm "$futag_llvm" --output "$output" --workers "${PROCESSES:-16}" --keep-failed > "$results/$backend-compile.json"
 done
 printf 'backend\tsources\tcompiled\tfailed\n' > "$results/summary.tsv"

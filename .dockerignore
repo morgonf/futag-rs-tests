@@ -1,7 +1,11 @@
 .git
-.tools
+.tools/*
+!.tools/futag-bin/
+.tools/futag-bin/*
+!.tools/futag-bin/futag
 results
 **/json-c-json-c-*
+**/libarchive-3.7.7
 **/.futag-build
 **/.futag-install
 **/futag-fuzz-drivers*
