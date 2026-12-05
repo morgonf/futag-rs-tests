@@ -1,6 +1,6 @@
 # Результаты проверки json-c
 
-Проверка выполнена 05.12.2026 в `futag-build:ubuntu22` с futag-rs `v3.0.2` и FUTAG toolchain `v3.0.0`.
+Проверка выполнена 05.12.2026 в `futag-build:ubuntu22` с futag-rs `v3.0.2` и FUTAG toolchain `v3.0.0`. В тот же день сводка повторена в чистом образе `futag-rs-tests:latest`, результаты совпали.
 
 ## Входные данные
 

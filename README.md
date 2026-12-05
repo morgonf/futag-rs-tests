@@ -45,11 +45,13 @@ export FUTAG_LLVM="$PWD/.tools/futag-llvm"
 ./Docker.run.sh
 ```
 
+`Docker.run.sh` запускает smoke-проверки трёх обёрток в собранном образе.
+
 Для проверки существующего образа `futag-build:ubuntu22` можно передать бинарник и toolchain через монтирование, не выполняя `get-Futag.sh` повторно.
 
 ## Известные проблемы
 
-`json-c/smoke.sh` проверяет две обёртки. `json_object_new_int64` выполняется успешно, `json_tokener_parse` показывает известную утечку результата. Подробности находятся в `KNOWN_ISSUES.md`.
+`json-c/smoke.sh` проверяет три обёртки. `json_object_new_int64` и FDP `json_parse_int64` выполняются успешно, `json_tokener_parse` показывает известную утечку результата. Подробности находятся в `KNOWN_ISSUES.md`.
 
 ## Отличия от upstream
 
