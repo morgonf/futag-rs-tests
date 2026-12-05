@@ -1,0 +1,10 @@
+.git
+.tools
+results
+**/json-c-json-c-*
+**/.futag-build
+**/.futag-install
+**/futag-fuzz-drivers*
+**/.futag-fuzz-drivers*
+**/*.tar.gz
+**/*.tar.xz
